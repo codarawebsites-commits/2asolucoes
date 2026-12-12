@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Drone agrícola pulverizando lavoura</title>
+  <desc id="desc">Ilustração em verdes vivos de um drone pulverizador sobre linhas de cultivo.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eaf4df"/><stop offset="1" stop-color="#b9d78e"/></linearGradient>
+    <linearGradient id="field" x2="0" y2="1"><stop stop-color="#77ad4d"/><stop offset="1" stop-color="#1d6538"/></linearGradient>
+    <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#f7ffe7" stop-opacity=".8"/><stop offset="1" stop-color="#f7ffe7" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.3" width="1.4" height="1.7"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1100H0z"/>
+  <circle cx="1310" cy="210" r="94" fill="#c3e668" opacity=".8"/>
+  <path d="M0 510q250-120 510 0t520 0q290-125 570 3v587H0Z" fill="#9bc96b"/>
+  <path d="M0 622q280-115 570 0t540-8q260-100 490 4v482H0Z" fill="url(#field)"/>
+  <g fill="none" stroke="#c6e578" stroke-width="17" opacity=".72">
+    <path d="M85 1100q320-325 640-500"/><path d="M300 1100q260-320 470-500"/><path d="M525 1100q175-315 250-500"/><path d="M760 1100q70-320 35-500"/><path d="M1000 1100q-45-300-120-500"/><path d="M1230 1100q-150-305-300-500"/><path d="M1480 1100q-220-330-450-500"/>
+  </g>
+  <ellipse cx="800" cy="544" rx="255" ry="40" fill="#133d27" opacity=".16"/>
+  <g filter="url(#shadow)" stroke="#143d2b" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M690 350 466 285M710 338 596 190M890 338l115-148M910 350l224-65" fill="none" stroke-width="24"/>
+    <g fill="#f5f7ea" stroke-width="14">
+      <rect x="364" y="268" width="180" height="32" rx="16"/><rect x="508" y="165" width="176" height="30" rx="15"/><rect x="916" y="165" width="176" height="30" rx="15"/><rect x="1058" y="268" width="180" height="32" rx="16"/>
+    </g>
+    <g fill="#b9e34a" stroke-width="10"><circle cx="454" cy="284" r="13"/><circle cx="596" cy="180" r="13"/><circle cx="1004" cy="180" r="13"/><circle cx="1148" cy="284" r="13"/></g>
+    <path d="M720 330q80-42 160 0l-16 102H736Z" fill="#17633a" stroke-width="16"/>
+    <path d="M756 431h88l21 68q-65 40-130 0Z" fill="#d7e9b0" stroke-width="13"/>
+    <path d="M782 499v34m36-34v34" stroke="#143d2b" stroke-width="13"/>
+    <path d="M768 536q32 48 64 0" fill="none" stroke="#eff8dc" stroke-width="10"/>
+  </g>
+  <g fill="url(#mist)" opacity=".95"><path d="M780 550h40l-160 325h-95Z"/><path d="M830 550h40l195 325h-95Z"/></g>
+  <g fill="#f4ffd7" opacity=".9"><circle cx="686" cy="625" r="8"/><circle cx="724" cy="684" r="6"/><circle cx="898" cy="621" r="7"/><circle cx="930" cy="698" r="9"/><circle cx="770" cy="753" r="7"/><circle cx="842" cy="811" r="6"/></g>
+  <g transform="translate(70 74)"><rect width="125" height="82" rx="8" fill="#153c2d"/><text x="62" y="55" text-anchor="middle" fill="#f5f8ea" font-family="Arial,sans-serif" font-weight="700" font-size="42">2A</text></g>
+</svg>

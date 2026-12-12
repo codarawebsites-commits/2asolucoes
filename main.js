@@ -1,0 +1,10 @@
+const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), {threshold:.18});
+document.querySelectorAll('.kicker,.intro-grid,.pillars,.section-head,.service-list a,.feature-copy,.steps,.contact-text,.form-panel').forEach(el=>observer.observe(el));
+const menu=document.querySelector('.menu'), nav=document.querySelector('#nav');
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');nav.classList.remove('open');}));
+const WHATSAPP_NUMBER='5562999582525';
+const form=document.querySelector('#quote-form');
+form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const data=new FormData(form);const message=encodeURIComponent(`Olá, sou ${data.get('name')}. Minha área fica em ${data.get('city')}. Gostaria de conversar sobre: ${data.get('details')}. Meu WhatsApp é ${data.get('phone')}.`);const error=form.querySelector('.form-error');if(!WHATSAPP_NUMBER){error.textContent='[REVISAR] O WhatsApp oficial da 2A ainda precisa ser configurado.';return;}window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,'_blank','noopener,noreferrer');});
+document.querySelector('.whats-direct').addEventListener('click',event=>{if(WHATSAPP_NUMBER){event.preventDefault();window.open(`https://wa.me/${WHATSAPP_NUMBER}`,'_blank','noopener,noreferrer');}});
+document.querySelector('#year').textContent=new Date().getFullYear();
