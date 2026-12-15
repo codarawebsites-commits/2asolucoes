@@ -3,8 +3,8 @@ document.querySelectorAll('.kicker,.intro-grid,.pillars,.section-head,.service-l
 const menu=document.querySelector('.menu'), nav=document.querySelector('#nav');
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');nav.classList.remove('open');}));
-const WHATSAPP_NUMBER='5562999582525';
+const WHATSAPP_NUMBER='5564999344119';
 const form=document.querySelector('#quote-form');
-form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const data=new FormData(form);const message=encodeURIComponent(`Olá, sou ${data.get('name')}. Minha área fica em ${data.get('city')}. Gostaria de conversar sobre: ${data.get('details')}. Meu WhatsApp é ${data.get('phone')}.`);const error=form.querySelector('.form-error');if(!WHATSAPP_NUMBER){error.textContent='[REVISAR] O WhatsApp oficial da 2A ainda precisa ser configurado.';return;}window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,'_blank','noopener,noreferrer');});
+form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const data=new FormData(form);const message=encodeURIComponent(`Olá, sou ${data.get('name')}. Minha área fica em ${data.get('city')}. Gostaria de solicitar um orçamento de pulverização: ${data.get('details')}. Meu WhatsApp é ${data.get('phone')}.`);const error=form.querySelector('.form-error');if(!WHATSAPP_NUMBER){error.textContent='Não foi possível abrir o WhatsApp. Tente novamente.';return;}window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,'_blank','noopener,noreferrer');});
 document.querySelector('.whats-direct').addEventListener('click',event=>{if(WHATSAPP_NUMBER){event.preventDefault();window.open(`https://wa.me/${WHATSAPP_NUMBER}`,'_blank','noopener,noreferrer');}});
 document.querySelector('#year').textContent=new Date().getFullYear();
