@@ -1,3 +1,8 @@
-:root{--green:#17633a;--deep:#0e3c26;--sage:#cfe5c7;--pale:#edf4e8;--white:#fbfdf8;--muted:#5f7564;--line:#c5d7c2;--lime:#b9e34a}
+:root{--green:#173b4e;--deep:#102c3b;--sage:#dce8e4;--pale:#edf3f0;--white:#fbfcf8;--text:#1b303a;--muted:#63747a;--line:#cbd7d7;--lime:#83b56d}
+.brand-logo{display:block;width:72px;height:72px;object-fit:contain}
+.hero h1 em,.section h2 em,.feature h2 em,.quote-band em,.contact h2 em{color:#347a4d}
+.eyebrow i{background:#347a4d}
+.header nav>a:not(.nav-cta):hover,.footer-links a:hover{color:#347a4d}
+.instagram-float{display:none}
 .drone-coordinate{position:absolute;right:18px;bottom:56px;padding:12px 14px;border-left:2px solid var(--lime);background:rgba(13,41,31,.76);color:#eff9e6;font-size:8px;letter-spacing:.18em;line-height:1.5}.drone-coordinate b{color:var(--lime);font-size:11px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
